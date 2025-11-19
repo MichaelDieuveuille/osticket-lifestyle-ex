@@ -18,8 +18,17 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 <h2>Ticket Lifecycle Stages</h2>
 
 -Intake: A user submits a ticket through email or the portal.
+<P>
+  
+</P>
 -Assignment and Communication: The ticket is assigned to an agent, and communication starts.
+<P>
+  
+</P>
 -Working the Issue: The agent works to resolve the issue and updates the ticket.
+<P>
+  
+</P>
 -Resolution: The ticket is closed with a resolution and the user is notified.
 
 <h2>Lifecycle Stages</h2>
